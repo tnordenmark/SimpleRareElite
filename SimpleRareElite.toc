@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: SimpleRareElite
+## Version: 1.29-Backport
+## Author: Meky / Backport by JTN
+## Notes: Display textures for Boss/Elite/Rare/RareElite on ElvUI and Shadowed Unit Frames
+## SavedVariablesPerCharacter: skin, fl
+## OptionalDeps: ShadowedUnitFrames, ElvUI, Tukui
+
+SimpleRareElite.lua
