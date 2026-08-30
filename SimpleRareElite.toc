@@ -1,4 +1,5 @@
 ## Interface: 30300
+## SavedVariables: SimpleRareEliteDB
 ## Title: SimpleRareElite
 ## Version: 1.29-Backport
 ## Author: Meky / Backport by JTN
